@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akwaba Architecture</title>
+<!-- Favicon / Logo -->
+<link rel="icon" type="logo.png" href="logo.png" />
+</head>
+<style>
+/* === CSS Fusionné === */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0d0d0d;
+    color: #f0f0f0;
+    overflow-x: hidden;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.7);
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #00e5ff;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+header .logo:hover {
+    transform: scale(1.1);
+}
+
+nav a {
+    margin-left: 30px;
+    color: #f0f0f0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s, transform 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+    transform: translateY(-3px);
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px 60px 20px; /* padding top for header */
+    text-align: center;
+    animation: fadeIn 2s ease-out;
+}
+
+main h1 {
+    font-size: 2.8em;
+    color: #00e5ff;
+    margin-bottom: 20px;
+    animation: textGlow 3s infinite alternate;
+}
+
+main p {
+    font-size: 1.3em;
+    color: #ccc;
+    max-width: 800px;
+    line-height: 1.6;
+    animation: fadeIn 2.5s ease-out;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(30px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes textGlow {
+    0% { text-shadow: 0 0 10px #00e5ff, 0 0 20px #00e5ff; }
+    100% { text-shadow: 0 0 20px #00e5ff, 0 0 40px #00e5ff; }
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #111;
+    color: #666;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px 20px;
+    }
+
+    nav a {
+        margin: 10px;
+    }
+
+    main h1 {
+        font-size: 2.2em;
+    }
+
+    main p {
+        font-size: 1em;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Akwaba Architecture</div>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="videos.html">Vidéos</a>
+        <a href="formations.html">Formations</a>
+        <a href="plans.html">Plans</a>
+    </nav>
+</header>
+
+<main>
+    <h1>🏛️ Nos Plans de Projets</h1>
+    <p>Pour le moment, aucun plan n’est disponible 😅. Restez connecté pour découvrir nos futurs plans architecturaux et projets exclusifs ! #AkwabaArchitecture #Plans #ComingSoon</p>
+</main>
+
+<footer>
+    &copy; 2026 Akwaba Architecture - Tous droits réservés
+</footer>
+
+</body>
+</html>
